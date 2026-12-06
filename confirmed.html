@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Confirmed – CGV Redesign</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><div class="wrap"><div class="nav-left"><a class="logo" href="index.html">CGV</a></div>
+<div class="nav-right"><span class="chip-btn">Jakarta</span></div></div></header>
+<main class="page"><div class="ok-wrap"><div class="steps"><span class="on"><b>1</b> Showtime</span><i></i><span class="on"><b>2</b> Seats</span><i></i><span class="on"><b>3</b> Confirmed</span></div>
+<div class="ok-ico" style="margin-top:32px">✓</div><h1>Booking Confirmed!</h1>
+<p class="sub">Tiketmu sudah siap. Tunjukkan kode QR di loket atau mesin kiosk CGV.</p>
+<div class="panel-card ticket"><div class="tag">E-TICKET</div><h2 id="t-movie">Select Movie</h2>
+<div class="grid2"><div><small>CINEMA</small><b id="t-cinema"></b></div><div><small>DATE</small><b id="t-date"></b></div><div><small>TIME</small><b id="t-time"></b></div><div><small>SEATS</small><b id="t-seats"></b></div></div>
+<div class="code"><div><small>BOOKING CODE</small><strong>CGV-8F3K2Q</strong></div><div class="qr" title="Scan di loket"></div></div></div>
+<p class="sub" style="font-size:13px">Reservasi terkonfirmasi. Ringkasan pemesanan dikirim ke emailmu (contoh).</p>
+<div class="ok-actions"><a class="btn btn-ghost" href="index.html">Back to Home</a><a class="btn btn-primary" href="index.html#booking">Book Another Movie</a></div></div></main>
+<script>const b=JSON.parse(sessionStorage.getItem('cgvBooking')||'{}');const s=sessionStorage.getItem('cgvSeats')||'E5, E6';
+const q=(i,v,f)=>document.getElementById(i).textContent=v||f;q('t-movie',b.movie,'Select Movie');q('t-cinema',b.cinema,'Select Cinema');q('t-date',b.date,'Select Date');q('t-time',b.time,'Select Time');q('t-seats',s);</script></body></html>

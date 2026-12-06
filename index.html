@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGV Cinemas – Redesign Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 11v2M13 17v2"/></symbol>
+</svg>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="wrap">
+    <div class="nav-left">
+      <a class="logo" href="index.html">CGV</a>
+      <nav class="nav-links" id="navLinks" style="margin-left:48px">
+        <a class="active" href="#movies">Tickets <svg class="i" width="16" height="16"><use href="#i-down"/></svg></a>
+        <a href="#special">Special Feature</a>
+        <a href="#fnb">F&amp;B</a>
+        <a href="#member">Membership <svg class="i" width="16" height="16"><use href="#i-down"/></svg></a>
+        <a href="#promo">More <svg class="i" width="16" height="16"><use href="#i-down"/></svg></a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <button class="chip-btn round" aria-label="Search"><svg class="i" width="18" height="18"><use href="#i-search"/></svg></button>
+      <button class="chip-btn"><svg class="i" width="16" height="16" style="color:var(--orange)"><use href="#i-pin"/></svg>Jakarta<svg class="i" width="14" height="14"><use href="#i-down"/></svg></button>
+      <a class="btn btn-ghost btn-sm hide-m" href="#">Login</a>
+      <a class="btn btn-primary btn-sm hide-m" href="#">Sign Up</a>
+      <a class="btn btn-tertiary btn-sm hide-m" href="design-system.html">UI Kit</a>
+      <button class="chip-btn round burger" id="burger" aria-label="Menu"><svg class="i" width="18" height="18"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="glow-layer"><div class="glow a"></div><div class="glow b"></div></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><i></i>No. 1 Cultureplex in Indonesia</span>
+        <h1>Bukan Bioskop <span>Biasa!</span></h1>
+        <p class="lead">Nonton, makan, hangout, semua seru di CGV. Jadi CGV Member dan dapat cashback di setiap transaksi.</p>
+        <div class="hero-btns">
+          <button class="btn btn-primary" id="bookTickets"><svg class="i" width="20" height="20"><use href="#i-ticket"/></svg>Book Tickets</button>
+          <a class="btn btn-ghost" href="#movies">Explore Movies</a>
+        </div>
+        <div class="chips"><span>4DX</span><span>Gold Class</span><span>Velvet Class</span><span>Sky Screen</span></div>
+      </div>
+      <div class="stack" aria-hidden="true">
+        <div class="poster-big p1"><span>Your Name</span></div>
+        <div class="poster-big p2"><span>3726 MDPL</span></div>
+        <div class="poster-big p3"><div class="play"><svg class="i" width="24" height="24"><use href="#i-play"/></svg></div><span>Hajatan Setan</span></div>
+      </div>
+    </div>
+
+    <!-- QUICK BOOKING (fungsional) -->
+    <div class="bar" id="booking" role="group" aria-label="Quick booking">
+      <div class="field" data-key="cinema">
+        <button class="field-btn" aria-haspopup="listbox" aria-expanded="false">
+          <span><span class="lbl">Cinema</span><span class="val empty">Select Cinema</span></span>
+          <svg class="i"><use href="#i-down"/></svg>
+        </button>
+        <div class="panel" role="listbox"></div>
+      </div>
+      <div class="field" data-key="movie">
+        <button class="field-btn" aria-haspopup="listbox" aria-expanded="false" disabled title="Pilih cinema dulu">
+          <span><span class="lbl">Movie</span><span class="val empty">Select Movie</span></span>
+          <svg class="i"><use href="#i-down"/></svg>
+        </button>
+        <div class="panel" role="listbox"></div>
+      </div>
+      <div class="field" data-key="date">
+        <button class="field-btn" aria-haspopup="listbox" aria-expanded="false" disabled title="Pilih film dulu">
+          <span><span class="lbl">Date</span><span class="val empty">Select Date</span></span>
+          <svg class="i"><use href="#i-down"/></svg>
+        </button>
+        <div class="panel" role="listbox"></div>
+      </div>
+      <div class="field" data-key="time">
+        <button class="field-btn" aria-haspopup="listbox" aria-expanded="false" disabled title="Pilih tanggal dulu">
+          <span><span class="lbl">Time</span><span class="val empty">Select Time</span></span>
+          <svg class="i"><use href="#i-down"/></svg>
+        </button>
+        <div class="panel" role="listbox"></div>
+      </div>
+      <button class="btn btn-primary" id="bookBtn" disabled><svg class="i" width="20" height="20"><use href="#i-ticket"/></svg>Book Now</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <!-- MOVIES -->
+  <section id="movies">
+    <div class="sec-head">
+      <div><h2>Explore Movies</h2><p>Exciting movies that will entertain you!</p></div>
+      <div class="head-tools">
+        <button class="tab on">Now Playing</button><button class="tab">Coming Soon</button>
+        <button class="arrow-btn" id="prev" aria-label="Sebelumnya"><svg class="i"><use href="#i-left"/></svg></button>
+        <button class="arrow-btn" id="next" aria-label="Berikutnya"><svg class="i"><use href="#i-right"/></svg></button>
+        <a class="link" href="#" style="margin-left:6px">View All <svg class="i" width="18" height="18"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="scroller" id="scroller"></div>
+  </section>
+
+  <!-- PROMO -->
+  <section id="promo">
+    <div class="sec-head"><div><h2>Today's Promotion</h2><p>Exclusive offers and highlights!</p></div><a class="link" href="#">View All <svg class="i" width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+    <div class="cards3" id="promos"></div>
+  </section>
+
+  <section id="partner">
+    <div class="sec-head"><div><h2>Partner Deal</h2><p>Exclusive deals and discounts!</p></div><a class="link" href="#">View All <svg class="i" width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+    <div class="cards3" id="partners"></div>
+  </section>
+
+  <!-- F&B -->
+  <section id="fnb">
+    <div class="sec-head"><div><h2>Food &amp; Drinks</h2><p>To complete your movie experience!</p></div><a class="link" href="#">View All <svg class="i" width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+    <div class="fb">
+      <div class="fb-feature">
+        <b style="font-size:14px">Snack Time</b>
+        <h3>Popcorn, nachos &amp; cold drinks, ready before the show.</h3>
+        <a class="btn" href="#">Order Snacks <svg class="i" width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="tiles" id="fbTiles"></div>
+    </div>
+  </section>
+
+  <!-- SPECIAL -->
+  <section id="special">
+    <div class="sec-head"><div><h2>CGV Special Feature</h2><p>Exclusive experiences only at CGV!</p></div><a class="link" href="#">View All <svg class="i" width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+    <div class="tiles three" id="specialTiles"></div>
+  </section>
+
+  <!-- CTA -->
+  <section id="member">
+    <div class="cta">
+      <div>
+        <span class="pill">CGV MEMBER</span>
+        <h2>Lebih Untung Jadi<br>CGV Member</h2>
+        <p>Dapat cashback tiap transaksi. Lebih sat set pakai CGV App, ada banyak fitur seru!</p>
+        <div class="row"><a class="btn dark" href="#">Join Membership</a><a class="btn out" href="#">Get the CGV App</a></div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="top"><b>CGV</b><small>Hi, Member!</small></div>
+        <div class="it"><i></i><div><u></u><u></u></div></div>
+        <div class="it"><i></i><div><u></u><u></u></div></div>
+        <div class="it"><i></i><div><u></u><u></u></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="logo" href="index.html">CGV</a>
+        <p>Bukan Bioskop Biasa! Nonton, makan, hangout, semua seru di CGV.</p>
+        <div class="social"><a href="#">IG</a><a href="#">X</a><a href="#">YT</a><a href="#">TT</a></div>
+      </div>
+      <div class="cols">
+        <div><h4>Tickets</h4><a href="#">Booking by Movie</a><a href="#">Booking by Cinema</a></div>
+        <div><h4>Explore</h4><a href="#">Special Feature</a><a href="#">F&amp;B</a><a href="#">Promotion</a><a href="#">News</a><a href="#">Sport Hall</a></div>
+        <div><h4>Membership</h4><a href="#">Membership Benefit</a><a href="#">Kids Club</a></div>
+        <div><h4>Support</h4><a href="#">Help Center</a><a href="#">Contact Us</a><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div>
+      </div>
+    </div>
+    <div class="foot-bot"><span>© 2026 CGV Cinemas Indonesia. All rights reserved.</span><span>Redesign concept</span></div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

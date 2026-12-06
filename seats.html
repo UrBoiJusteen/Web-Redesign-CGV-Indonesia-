@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilih Kursi – CGV Redesign</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><div class="wrap"><div class="nav-left"><a class="logo" href="index.html">CGV</a></div>
+<div class="nav-right"><span class="chip-btn">Jakarta</span></div></div></header>
+<main class="page"><div class="steps"><span class="on"><b>1</b> Showtime</span><i></i><span class="on"><b>2</b> Seats</span><i></i><span class=""><b>3</b> Confirmed</span></div>
+<h1 style="margin-top:24px">Pilih Kursi</h1><p class="sub">Ketuk kursi untuk memilih atau membatalkan. Pilihan awal: kursi terbaik di tengah.</p>
+<div class="seat-layout"><div class="panel-card"><div class="screen"></div><div class="screen-lbl">LAYAR</div><div class="seat-grid" id="grid"></div>
+<div class="legend"><span><i class="seat"></i>Available</span><span><i class="seat sel"></i>Selected</span><span><i class="seat taken"></i>Taken</span></div></div>
+<aside class="panel-card summary"><h3>YOUR BOOKING</h3><dl id="sum"></dl>
+<button class="btn btn-primary" id="confirm">Confirm Booking</button><a class="btn btn-ghost" href="index.html">Change Showtime</a>
+<p class="note">Harga dan kursi di halaman ini adalah contoh.</p></aside></div></main>
+<script src="js/data.js"></script><script src="js/seats.js"></script></body></html>
